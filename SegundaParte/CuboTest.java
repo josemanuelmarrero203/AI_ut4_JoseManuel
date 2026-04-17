@@ -1,0 +1,26 @@
+package Tema4_OptimizaciónYDocumentación.Integradora.SegundaParte;
+
+import org.junit.Test;
+
+import static org.junit.jupiter.api.Assertions.*;
+
+public class CuboTest {
+    @Test
+    public void testCalcularAreaBase() {
+        //Creo un cubo con un lado de 5
+        Cubo cubo = new Cubo(5);
+        //Creo la variable areaBase para almacenar el resultado del método calcularAreaBase
+        float areaBase = cubo.calcularAreaBase();
+        //El valor esperado del área de la base es 25, ya que 5 * 5 = 25.
+        //Con delta permito un margen de error de 0.001 para la comparación de números flotantes.
+        assertEquals(25, areaBase, 0.001);
+    }
+
+    @Test
+    public void testCalcularVolumen() {
+        Cubo cubo = new Cubo(5);
+        float volumen = cubo.calcularVolumen();
+        assertEquals(125, volumen, 0.001);
+    }
+}
+
