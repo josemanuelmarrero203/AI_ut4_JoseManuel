@@ -1,8 +1,10 @@
 package Tema4_OptimizaciónYDocumentación.Integradora.SegundaParte;
 
 import org.junit.Test;
+import org.junit.jupiter.api.Assertions;
 
 import static org.junit.jupiter.api.Assertions.*;
+import static org.testng.AssertJUnit.assertEquals;
 
 public class CuboTest {
     @Test
@@ -21,6 +23,14 @@ public class CuboTest {
         Cubo cubo = new Cubo(5);
         float volumen = cubo.calcularVolumen();
         assertEquals(125, volumen, 0.001);
+    }
+
+    //Añado un tercer test
+    @Test
+    public void testCalcularVolumen2() {
+        Cubo cubo = new Cubo(10);
+        float volumen = cubo.calcularVolumen();
+        Assertions.assertEquals(1000, volumen, 0.001);
     }
 }
 
