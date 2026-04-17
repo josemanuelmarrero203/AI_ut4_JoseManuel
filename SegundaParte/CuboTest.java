@@ -7,6 +7,9 @@ import static org.junit.jupiter.api.Assertions.*;
 import static org.testng.AssertJUnit.assertEquals;
 
 public class CuboTest {
+    /**
+     * Test para calcular el área de la base de un cubo de lado 5.
+     */
     @Test
     public void testCalcularAreaBase() {
         //Creo un cubo con un lado de 5
@@ -18,6 +21,9 @@ public class CuboTest {
         assertEquals(25, areaBase, 0.001);
     }
 
+    /**
+     * Test para calcular el volumen de un cubo de lado 5.
+     */
     @Test
     public void testCalcularVolumen() {
         Cubo cubo = new Cubo(5);
