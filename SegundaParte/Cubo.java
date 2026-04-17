@@ -21,6 +21,7 @@ public class Cubo {
      * Constructor del cubo que recibe el lado, el área de la base y el volumen como parámetros.
      * @param lado
      */
+    //Acabo de añadir que en el construtor se realicen los cálculos del área de la base y el volumen a partir del lado recibido como parámetro.
     public Cubo(float lado) {
         this.lado = lado;
     }
